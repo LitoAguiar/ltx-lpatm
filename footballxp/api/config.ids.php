@@ -44,4 +44,10 @@ return [
             'pagina'       => '6acf7647cc21be0020f726c4',
         ],
     ],
+
+    // Funil "LTX - Missão Manchester" (6b04e9d584f91d001dba6757)
+    'manchester' => [
+        'stage_id' => '6b04e9d584f91d001dba6759', // Pré-inscrição (site)
+        // Contato feito ...5a · Identificação do interesse ...5b · Apresentação ...5c · Proposta enviada ...5d
+    ],
 ];

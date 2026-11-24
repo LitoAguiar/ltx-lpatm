@@ -106,6 +106,15 @@ p{margin:0}
 .visit{background:var(--panel-2);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .visit .ph{aspect-ratio:16/10;overflow:hidden;background:#151a14}
 .visit .ph img{width:100%;height:100%;object-fit:cover}
+.visit .ph{position:relative}
+.visit .ph.logo{display:flex;align-items:center;justify-content:center;background:#f4f6f1;padding:32px 48px}
+.visit .ph.logo img{width:auto;height:auto;max-width:72%;max-height:60%;object-fit:contain}
+.visit .chip,.visit .chips{position:absolute;left:16px;bottom:16px}
+.visit .chips{display:flex;gap:8px}
+.visit .chips .chip{position:static}
+.visit .chip{background:#f4f6f1;border-radius:10px;padding:8px 12px;display:flex;align-items:center;height:44px}
+.visit .chip img{height:26px;width:auto;max-width:110px;object-fit:contain}
+.visit .chip.txt{font-weight:900;font-size:20px;color:#11140d}
 .visit .ph.none{display:flex;align-items:flex-end;padding:22px;background:linear-gradient(135deg,#17200f,#0c0f0a)}
 .visit .ph.none b{font-weight:900;font-style:italic;font-size:44px;line-height:1;color:var(--lime);text-transform:uppercase}
 .visit .bd{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
@@ -119,6 +128,8 @@ p{margin:0}
 .city{background:linear-gradient(180deg,#081320 0%,#050a10 100%);position:relative}
 .city .head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end}
 .city h2 span{color:var(--sky)}
+.crest-row{display:flex;gap:24px;align-items:center}
+.crest{width:clamp(72px,9vw,112px);height:auto;flex:none}
 .areas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:rgba(127,184,230,.25);border:1px solid rgba(127,184,230,.25);border-radius:16px;overflow:hidden;margin-top:40px}
 .area{background:#0a1522;padding:22px 18px;display:flex;flex-direction:column;gap:8px;min-height:130px}
 .area b{font-size:13px;color:var(--sky);font-weight:700}
@@ -270,25 +281,28 @@ footer p{font-size:13px;color:var(--muted);max-width:90ch}
 <section class="band" id="visitas">
   <div class="wrap">
     <span class="eyebrow">Parte 1 · As visitas</span>
-    <h2>Tecnologia, indústria e ciência com marca internacional</h2>
+    <h2>As empresas que vamos visitar</h2>
     <div class="visits">
-      <article class="visit"><div class="ph none"><b>Big<br>techs</b></div><div class="bd"><span class="k">Plataformas digitais</span><h3>Big techs com operação em Manchester</h3><p>Escritórios internacionais de plataformas globais de tecnologia e viagens: produto, dados, engenharia e experiência do cliente em escala.</p></div></article>
-      <article class="visit"><div class="ph"><img src="img/daresbury.jpg" alt="Vista aérea do campus científico de Daresbury" loading="lazy"></div><div class="bd"><span class="k">IA e supercomputação</span><h3>Supercomputação para a indústria</h3><p>Centro de pesquisa aplicada que leva IA e supercomputação para empresas, num modelo de colaboração entre governo, indústria e academia.</p></div></article>
-      <article class="visit"><div class="ph"><img src="img/grafeno.jpg" alt="Prédio do National Graphene Institute, na Universidade de Manchester" loading="lazy"></div><div class="bd"><span class="k">Ciência que vira negócio</span><h3>O grafeno de Manchester</h3><p>O material foi isolado na Universidade de Manchester em 2004 e rendeu o Nobel de Física de 2010. Hoje é exemplo de inovação aberta entre universidade e indústria.</p></div></article>
-      <article class="visit"><div class="ph none"><b>Indús-<br>tria</b></div><div class="bd"><span class="k">Manufatura de referência</span><h3>Fábrica de alto padrão e eletrificação</h3><p>Uma planta industrial de luxo a cerca de uma hora de Manchester, onde artesanato e automação trabalham lado a lado na transição para o elétrico.</p></div></article>
-      <article class="visit"><div class="ph"><img src="img/mediacity.jpg" alt="MediaCityUK à noite, em Salford Quays" loading="lazy"></div><div class="bd"><span class="k">Mídia e conteúdo</span><h3>MediaCityUK</h3><p>Polo de mídia com mais de 250 empresas de conteúdo e tecnologia, onde são produzidos alguns dos programas esportivos mais vistos do Reino Unido.</p></div></article>
-      <article class="visit"><div class="ph none"><b>Marca &amp;<br>varejo</b></div><div class="bd"><span class="k">Marca, e-commerce e varejo</span><h3>Marcas globais e e-commerce</h3><p>Empresas de material esportivo e de e-commerce que escalaram a partir de Manchester, incluindo a ponte natural com o universo do City.</p></div></article>
+      <article class="visit"><div class="ph logo"><img src="img/logos/booking.png" alt="Booking.com"></div><div class="bd"><span class="k">Plataforma digital</span><h3>Booking.com</h3><p>O campus de Manchester é o 2º maior escritório internacional da Booking, atrás só de Amsterdã. Sedia a divisão global Trips, com mais de 1.300 pessoas de mais de 70 nacionalidades.</p></div></article>
+      <article class="visit"><div class="ph logo"><img src="img/logos/aws.png" alt="Amazon Web Services"></div><div class="bd"><span class="k">Big tech</span><h3>Amazon e AWS</h3><p>Escritório corporativo com mais de 600 profissionais de Amazon e AWS: engenheiros de software, cientistas aplicados e arquitetos de soluções, com trabalho próximo às startups locais.</p></div></article>
+      <article class="visit"><div class="ph"><img src="img/industria.jpg" alt="Bentley Continental GT" loading="lazy"><span class="chip"><img src="img/logos/bentley.png" alt="Bentley Motors"></span></div><div class="bd"><span class="k">Indústria de referência</span><h3>Bentley Motors</h3><p>A “Dream Factory” de Crewe, a 1h de Manchester: mais de 4.000 funcionários, £2,5 bi em transformação, o 1º Bentley 100% elétrico e artesanato e automação lado a lado.</p></div></article>
+      <article class="visit"><div class="ph"><img src="img/daresbury.jpg" alt="Vista aérea do campus científico de Daresbury" loading="lazy"><span class="chip"><img src="img/logos/ibm.png" alt="IBM"></span></div><div class="bd"><span class="k">IA e supercomputação</span><h3>Hartree Centre · IBM</h3><p>Centro de supercomputação do governo britânico com a IBM, dedicado à indústria: programa de £210 mi e o supercomputador de IA Mary Coombs. Fica em Daresbury, a 40 min de Manchester.</p></div></article>
+      <article class="visit"><div class="ph"><img src="img/grafeno.jpg" alt="Prédio do National Graphene Institute, na Universidade de Manchester" loading="lazy"></div><div class="bd"><span class="k">Universidade de Manchester</span><h3>Graphene@Manchester</h3><p>O grafeno foi isolado em Manchester em 2004 e rendeu o Nobel de Física de 2010. O National Graphene Institute e o GEIC levam a pesquisa do laboratório ao mercado.</p></div></article>
+      <article class="visit"><div class="ph"><img src="img/mediacity.jpg" alt="MediaCityUK à noite, em Salford Quays" loading="lazy"><span class="chips"><span class="chip"><img src="img/logos/puma.png" alt="Puma"></span><span class="chip txt">THG</span><span class="chip"><img src="img/logos/bbc.png" alt="BBC"></span></span></div><div class="bd"><span class="k">Marca, varejo e mídia</span><h3>Puma UK, THG e MediaCityUK</h3><p>A Puma, fornecedora do uniforme do City, tem sede no polo tech Circle Square; a THG é unicórnio de e-commerce; a MediaCityUK reúne BBC, ITV e mais de 250 empresas de mídia.</p></div></article>
     </div>
-    <p class="note">A agenda de visitas está em confirmação com as empresas. Os nomes confirmados e a ordem dos dias seguem com a proposta individual.</p>
+    <p class="note">Visitas em negociação com as empresas e sujeitas a confirmação. A agenda final e a ordem dos dias seguem com a proposta individual.</p>
   </div>
 </section>
 
 <section class="band city" id="city">
   <div class="wrap">
     <div class="head">
-      <div>
+      <div class="crest-row">
+        <img class="crest" src="img/city-escudo.png" alt="Escudo do Manchester City">
+        <div>
         <span class="eyebrow sky">Parte 2 · A imersão</span>
         <h2>Dois dias dentro do <span>Manchester City</span></h2>
+        </div>
       </div>
       <p class="lead">O clube estudado como organização de alta performance: sessões de 60 a 90 minutos com os líderes de cada área, com espaço para perguntas, distribuídas em dois dias, mais o dia de jogo.</p>
     </div>
@@ -317,9 +331,9 @@ footer p{font-size:13px;color:var(--muted);max-width:90ch}
     <h2>Sete dias em Manchester</h2>
     <ol class="days">
       <li class="day"><span class="d">D1</span><span class="t">Chegada</span><span class="s">Check-in e jantar de abertura com a tese da missão.</span></li>
-      <li class="day"><span class="d">D2</span><span class="t">Tecnologia</span><span class="s">Big techs e plataformas digitais.</span></li>
-      <li class="day"><span class="d">D3</span><span class="t">Indústria e IA</span><span class="s">Manufatura de referência e supercomputação aplicada.</span></li>
-      <li class="day"><span class="d">D4</span><span class="t">Inovação e marca</span><span class="s">Grafeno, marcas globais, e-commerce e MediaCityUK.</span></li>
+      <li class="day"><span class="d">D2</span><span class="t">Tecnologia</span><span class="s">Booking.com e Amazon/AWS.</span></li>
+      <li class="day"><span class="d">D3</span><span class="t">Indústria e IA</span><span class="s">Bentley (Crewe) e Hartree Centre/IBM.</span></li>
+      <li class="day"><span class="d">D4</span><span class="t">Inovação e marca</span><span class="s">Graphene@Manchester, Puma, THG ou MediaCityUK.</span></li>
       <li class="day c"><span class="d">D5</span><span class="t">City · dia 1</span><span class="s">Áreas de negócio do clube.</span></li>
       <li class="day c"><span class="d">D6</span><span class="t">City · dia 2 e jogo</span><span class="s">Operação do dia de jogo e a partida, no camarote.</span></li>
       <li class="day"><span class="d">D7</span><span class="t">Retorno</span><span class="s">Ou início da extensão em Londres com a Fórmula E.</span></li>
@@ -344,7 +358,7 @@ footer p{font-size:13px;color:var(--muted);max-width:90ch}
     <h2>Pacote base e extensão opcional</h2>
     <div class="plans">
       <article class="plan"><div class="ph"><img src="img/etihad-aereo.jpg" alt="Etihad Stadium visto do alto" loading="lazy"></div><div class="bd"><span class="k">Base · Manchester</span><p class="n">6 dias</p><h3>Cerca de 18 a 23 de maio de 2027</h3><ul><li>Visitas às empresas de referência</li><li>Dois dias de imersão no Manchester City</li><li>Jogo no camarote</li></ul></div></article>
-      <article class="plan ext"><div class="ph"><img src="img/brands-hatch.jpg" alt="Circuito de Brands Hatch, na Inglaterra" loading="lazy"></div><div class="bd"><span class="k">Extensão · Londres e Fórmula E</span><p class="n">+7 dias</p><h3>24 a 30 de maio de 2027</h3><ul><li>Sedes europeias de big techs em Londres</li><li>London E-Prix em Brands Hatch, 29 e 30 de maio</li><li>Eletrificação, energia e tecnologia no fim de semana</li></ul></div></article>
+      <article class="plan ext"><div class="ph"><img src="img/brands-hatch.jpg" alt="Circuito de Brands Hatch, na Inglaterra" loading="lazy"></div><div class="bd"><img src="img/logos/formula-e.png" alt="ABB FIA Formula E World Championship" style="height:22px;width:auto;background:#f4f6f1;padding:6px 10px;border-radius:8px;box-sizing:content-box;align-self:flex-start"><span class="k">Extensão · Londres e Fórmula E</span><p class="n">+7 dias</p><h3>24 a 30 de maio de 2027</h3><ul><li>Sedes europeias de big techs em Londres</li><li>London E-Prix em Brands Hatch, 29 e 30 de maio</li><li>Eletrificação, energia e tecnologia no fim de semana</li></ul></div></article>
     </div>
     <p class="note">Ninguém precisa ficar 13 dias fora: quem quer a experiência completa adiciona a extensão. Investimento, condições e o que está incluso seguem na proposta individual.</p>
   </div>
@@ -358,7 +372,7 @@ footer p{font-size:13px;color:var(--muted);max-width:90ch}
       <details><summary>Quando é a missão?</summary><p>O pacote base acontece em maio de 2027, com chegada prevista para 18 de maio e jogo previsto para 23 de maio. A extensão em Londres vai de 24 a 30 de maio.</p></details>
       <details><summary>Quantas vagas existem?</summary><p>O grupo é fechado, de 20 a 40 participantes, para garantir acesso real aos líderes nas sessões com perguntas.</p></details>
       <details><summary>E se a data do jogo mudar?</summary><p>As datas da Premier League podem ser alteradas pela TV. A viagem é organizada pela janela de maio e o roteiro se ajusta ao jogo confirmado.</p></details>
-      <details><summary>Quais empresas serão visitadas?</summary><p>A agenda está em confirmação. A lista final de empresas segue com a proposta, e só entra no programa o que estiver confirmado por escrito.</p></details>
+      <details><summary>Quais empresas serão visitadas?</summary><p>O roteiro prevê Booking.com, Amazon/AWS, Bentley Motors, Hartree Centre/IBM, Graphene@Manchester, Puma UK, THG e MediaCityUK. As visitas estão em negociação; a agenda final segue com a proposta.</p></details>
       <details><summary>Posso ir só para a parte de Manchester?</summary><p>Sim. O pacote base cobre Manchester e o Manchester City. A extensão em Londres com a Fórmula E é opcional.</p></details>
       <details><summary>Qual é o investimento?</summary><p>O valor depende do pacote escolhido e é enviado na proposta individual, junto com o que está incluso.</p></details>
     </div>
@@ -401,7 +415,7 @@ footer p{font-size:13px;color:var(--muted);max-width:90ch}
         <li><a href="../privacidade/">Política de Privacidade</a></li>
       </ul>
     </div>
-    <p>Missão Empresarial Manchester é um programa independente da LTX Global, sem afiliação ao Manchester City ou às empresas citadas. Agenda, acessos e datas sujeitos a confirmação dos parceiros. Imagens ilustrativas.</p>
+    <p>Missão Empresarial Manchester é um programa independente da LTX Global, sem afiliação ao Manchester City ou às empresas citadas. Marcas e logotipos pertencem aos seus titulares. Agenda, acessos e datas sujeitos a confirmação dos parceiros. Imagens ilustrativas.</p>
     <p>© 2026 LTX GLOBAL LTDA · CNPJ 69.776.866/0001-95</p>
   </div>
 </footer>
