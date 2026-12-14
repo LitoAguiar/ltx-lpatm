@@ -18,6 +18,7 @@ $f = [
     'alunos'      => ltx_str($in['alunos'] ?? '', 40),
     'idades'      => ltx_str($in['idades'] ?? '', 80),
     'instagram'   => ltx_str($in['instagram'] ?? '', 80),
+    'potencial'   => in_array($in['potencial'] ?? '', ['1 a 4', '5 a 14', '15 ou mais', 'Ainda não sei'], true) ? $in['potencial'] : '',
     'consentimento' => !empty($in['consentimento']),
 ];
 
@@ -85,6 +86,7 @@ if ($id !== '') {
         'Responsável: ' . $f['responsavel'] . ($f['cargo'] ? ', ' . $f['cargo'] : ''),
         'WhatsApp: ' . $f['whatsapp'] . ' | E-mail: ' . $f['email'],
         'Alunos: ' . $f['alunos'] . ' | Idades: ' . ($f['idades'] ?: '-'),
+        'Atletas que imagina levar: ' . ($f['potencial'] ?: '-') . ' (faixas: 1–4 = 5% · 5–14 = 6% · 15+ = 7% + treinador como staff)',
         'Instagram: ' . ($f['instagram'] ?: '-'),
         'Link do parceiro após aprovação: https://ltxglobal.com.br/footballxp/?p=' . $code,
     ]));

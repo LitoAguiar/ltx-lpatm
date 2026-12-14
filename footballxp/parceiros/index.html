@@ -4,12 +4,12 @@
 <link rel="apple-touch-icon" href="/footballxp/img/fx-apple-touch-icon.png">
 <meta name="theme-color" content="#0f1f42">
 <title>Parceiros Football Experience</title>
-<meta name="description" content="Programa de parceiros do Football Experience Madrid 2027: escolinhas, escolas e clubes indicam famílias e recebem 5% de cada inscrição, atleta e acompanhante.">
+<meta name="description" content="Programa de parceiros do Football Experience Madrid 2027: escolinhas, escolas e clubes indicam famílias e recebem de 5% a 7% de cada inscrição, atleta e acompanhante; com 15 atletas, o treinador viaja como staff.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@300;400;500;600;700;800&display=swap">
 <style>
-/* Layout: mesma identidade da LP do produto (noite, azul Atlético, ouro) — página B2B: o número 5% é o herói, depois o passo a passo, as regras e o cadastro. */
+/* Layout: mesma identidade da LP do produto (noite, azul Atlético, ouro) — página B2B: a comissão de até 7% é o herói, depois o passo a passo, as faixas, as regras e o cadastro. */
 :root{
   --night:#0a0c12;
   --navy:#0f1f42;
@@ -81,7 +81,19 @@ p{margin:0}
 .pct span{font-size:18px;font-weight:600;line-height:1.35}
 .pct p{color:var(--muted);font-size:15px}
 .pct hr{border:0;border-top:1px dashed rgba(255,255,255,.25);margin:6px 0}
+.pct .upto{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+
+/* FAIXAS */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.tier{border:1px solid var(--line);border-radius:16px;padding:30px 26px;background:#101f44;display:flex;flex-direction:column;gap:10px}
+.tier.top{border-color:var(--gold);background:linear-gradient(160deg,#1a2c5c,#14244a)}
+.tier .who{font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.tier b{font-family:var(--display);font-weight:400;font-size:84px;line-height:.9;color:var(--gold)}
+.tier h3{font-size:26px}
+.tier p{color:#c9cfdb;font-size:15px}
+.tiers-note{margin-top:20px;color:var(--muted);font-size:15px;max-width:820px}
+@media (max-width:900px){.tiers{grid-template-columns:1fr}}
 
 /* PASSOS */
 .steps{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden}
@@ -181,17 +193,18 @@ footer{background:#14171e;padding-block:44px}
       <div class="stack">
         <span class="eyebrow">Escolinhas, escolas particulares e clubes</span>
         <h1>Leve seus alunos ao Atlético de Madrid. <span class="gold">E sua instituição ganha junto.</span></h1>
-        <p class="lead">Seja parceiro do Football Experience Madrid 2027. Você apresenta o programa às suas famílias, a equipe LTX cuida do atendimento e da venda, e sua instituição recebe comissão por cada inscrição indicada.</p>
+        <p class="lead">Seja parceiro do Football Experience Madrid 2027. Você só apresenta o programa às suas famílias. A equipe LTX cuida do atendimento, da venda e do relacionamento, e sua instituição recebe de 5% a 7% de cada inscrição indicada. Com 15 atletas, o treinador vai junto como staff.</p>
         <div class="btns">
           <a class="btn btn-gold" href="#cadastro">Quero ser parceiro</a>
           <a class="btn btn-ghost" href="#como-funciona">Como funciona</a>
         </div>
       </div>
       <div class="pct">
-        <b>5%</b>
-        <span>do valor total de cada inscrição indicada por você, atleta e acompanhante.</span>
+        <span class="upto">Comissão de até</span>
+        <b>7%</b>
+        <span>do valor de cada inscrição indicada, atleta e acompanhante, conforme o número de atletas da sua instituição na viagem.</span>
         <hr>
-        <p>Exemplo: a cada R$ 100 mil em inscrições vindas da sua instituição, R$ 5 mil ficam com ela.</p>
+        <p>Metade paga quando a família paga a entrada, metade na quitação. A faixa mais alta vale para todas as inscrições, desde a primeira.</p>
       </div>
     </div>
   </div>
@@ -207,9 +220,25 @@ footer{background:#14171e;padding-block:44px}
       <li><b>1</b><h3>Cadastro</h3><p>Preencha o formulário desta página com os dados da instituição.</p></li>
       <li><b>2</b><h3>Aprovação</h3><p>A equipe LTX valida o cadastro e envia o termo de adesão.</p></li>
       <li><b>3</b><h3>Link e QR code</h3><p>Você recebe um link exclusivo e o kit de divulgação com a sua marca.</p></li>
-      <li><b>4</b><h3>Famílias</h3><p>Você apresenta o programa. A LTX faz a reunião de pais, o atendimento e o fechamento.</p></li>
-      <li><b>5</b><h3>Comissão</h3><p>5% de cada inscrição confirmada que veio de você, conforme o termo de adesão.</p></li>
+      <li><b>4</b><h3>Famílias</h3><p>Você abre a porta. A LTX faz a reunião de pais, o atendimento e a venda.</p></li>
+      <li><b>5</b><h3>Comissão</h3><p>De 5% a 7%, paga em duas partes: na entrada e na quitação de cada inscrição.</p></li>
     </ol>
+  </div>
+</section>
+
+<section class="band" id="faixas">
+  <div class="wrap">
+    <div class="stack">
+      <span class="eyebrow">Faixas de comissão</span>
+      <h2>Quanto mais atletas, <span class="gold">maior a faixa.</span></h2>
+      <p class="lead">A faixa é definida pelo número de atletas da sua instituição na viagem e vale de forma retroativa para todas as inscrições indicadas por você, atletas e acompanhantes.</p>
+    </div>
+    <div class="tiers">
+      <div class="tier"><span class="who">Indicação</span><h3>1 a 4 atletas</h3><b>5%</b><p>Link exclusivo e kit de divulgação com a marca da sua instituição.</p></div>
+      <div class="tier"><span class="who">Parceiro</span><h3>5 a 14 atletas</h3><b>6%</b><p>Retroativo a todas as inscrições, mais o selo “Escola Parceira Football Experience” para usar na comunicação da instituição.</p></div>
+      <div class="tier top"><span class="who">Turma do parceiro</span><h3>15 atletas ou mais</h3><b>7%</b><p>Retroativo a todas as inscrições, mais uma vaga para o treinador da instituição viajar como staff do grupo, com hospedagem, treinos e jogo. A passagem aérea do treinador fica por conta da instituição.</p></div>
+    </div>
+    <p class="tiers-note">Pagamento em reais: 50% da comissão quando a família paga a entrada e 50% na quitação do pacote. Regras completas no termo de adesão.</p>
   </div>
 </section>
 
@@ -222,8 +251,9 @@ footer{background:#14171e;padding-block:44px}
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Link e QR code exclusivos: toda inscrição que chega por eles é registrada em nome da sua instituição.</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Kit de divulgação com a sua marca: artes para redes e WhatsApp, apresentação e comunicado para as famílias.</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Reunião de pais conduzida pela equipe LTX, na sua instituição ou online.</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Atendimento, contrato e pagamento feitos pela LTX. Sua equipe não precisa vender.</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Acompanhamento das inscrições indicadas por você.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Atendimento e venda feitos pela LTX; contratação e emissão do pacote pela Next Sport Travel, operadora parceira do programa. Sua equipe não precisa vender.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Acompanhamento das inscrições indicadas por você e da sua faixa de comissão.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Com 15 atletas ou mais, o treinador da sua instituição viaja com o grupo como staff.</li>
       </ul>
     </div>
     <div class="photo"><img src="../img/atletas-atletico.jpg?v=2" alt="Turma no banco de reservas do Estádio Metropolitano, casa do Atlético de Madrid" loading="lazy"></div>
@@ -240,7 +270,7 @@ footer{background:#14171e;padding-block:44px}
     <div class="facts">
       <div class="fact"><b>15 a 22 de maio</b><span>Madrid, 2027</span></div>
       <div class="fact"><b>7 a 17 anos</b><span>Sem exigência de experiência</span></div>
-      <div class="fact"><b>Atleta e acompanhante</b><span>Os dois geram comissão</span></div>
+      <div class="fact"><b>Atleta e acompanhante</b><span>Os dois geram comissão; a faixa conta atletas</span></div>
       <div class="fact"><b>Pacote terrestre</b><span>Passagem aérea não incluída</span></div>
     </div>
     <div class="btns" style="margin-top:36px"><a class="btn btn-ghost" href="../">Ver a página do programa</a></div>
@@ -258,6 +288,8 @@ footer{background:#14171e;padding-block:44px}
       <div class="rule"><h3>O link exclusivo garante a indicação</h3><p>Inscrição feita pelo seu link ou QR code fica registrada em nome da sua instituição.</p></div>
       <div class="rule"><h3>Indicação declarada é validada</h3><p>Se a família escolher sua instituição no formulário sem usar o link, a LTX confirma com você antes de registrar a comissão.</p></div>
       <div class="rule"><h3>Vale o primeiro registro</h3><p>Se duas instituições indicarem a mesma família, vale o primeiro registro no sistema.</p></div>
+      <div class="rule"><h3>A instituição indica, não vende</h3><p>Nenhum professor vende em sala e nenhuma lista de contatos de famílias é repassada à LTX (LGPD). Quem tem interesse se cadastra pelo link da instituição.</p></div>
+      <div class="rule"><h3>Comissão só sobre pagamento feito</h3><p>A primeira metade é paga quando a família paga a entrada; a segunda, na quitação. Não há pagamento por lead ou por reunião.</p></div>
       <div class="rule warn"><h3>Sem promessa de carreira</h3><p>O programa é uma experiência esportiva e cultural. Nenhum parceiro pode apresentá-lo como seletiva, peneira ou caminho para contratação.</p></div>
     </div>
   </div>
@@ -292,7 +324,11 @@ footer{background:#14171e;padding-block:44px}
             <option value="">Selecione</option><option>Até 50</option><option>51 a 150</option><option>151 a 400</option><option>Mais de 400</option>
           </select></div>
         <div class="field"><label for="p-idades">Faixas de idade atendidas <em>(opcional)</em></label><input id="p-idades" name="idades" placeholder="Ex.: 7 a 15 anos"></div>
-        <div class="field full"><label for="p-insta">Instagram da instituição <em>(opcional)</em></label><input id="p-insta" name="instagram" placeholder="@suainstituicao"></div>
+        <div class="field"><label for="p-potencial">Quantos atletas você imagina levar? <em>(opcional)</em></label>
+          <select id="p-potencial" name="potencial">
+            <option value="">Selecione</option><option>1 a 4</option><option>5 a 14</option><option>15 ou mais</option><option>Ainda não sei</option>
+          </select></div>
+        <div class="field"><label for="p-insta">Instagram da instituição <em>(opcional)</em></label><input id="p-insta" name="instagram" placeholder="@suainstituicao"></div>
       </div>
       <div class="hp" aria-hidden="true"><label for="p-site">Site</label><input id="p-site" name="website" tabindex="-1" autocomplete="off"></div>
       <label class="consent" for="p-ok"><input id="p-ok" name="consentimento" type="checkbox" required><span>Autorizo o contato da equipe LTX Global por WhatsApp e e-mail sobre o programa de parceiros. <a href="../../privacidade/" target="_blank" rel="noopener">Política de privacidade</a>.</span></label>
@@ -310,9 +346,10 @@ footer{background:#14171e;padding-block:44px}
     </div>
     <div class="qa">
       <details open><summary>Quem pode ser parceiro?</summary><p>Escolinhas de futebol, escolas particulares, clubes e projetos esportivos com CNPJ.</p></details>
-      <details><summary>Como a comissão é calculada?</summary><p>5% do valor total de cada inscrição que veio da sua instituição, somando atleta e acompanhante.</p></details>
-      <details><summary>Quando a comissão é paga?</summary><p>Depois da confirmação do pagamento da inscrição, nos prazos definidos no termo de adesão.</p></details>
-      <details><summary>Minha equipe precisa vender?</summary><p>Não. Você apresenta e indica. Atendimento, reunião de pais, contrato e pagamento ficam com a equipe LTX.</p></details>
+      <details><summary>Como a comissão é calculada?</summary><p>Sobre o valor de cada inscrição que veio da sua instituição, somando atleta e acompanhante: 5% de 1 a 4 atletas, 6% de 5 a 14 e 7% a partir de 15. A faixa alcançada vale para todas as inscrições, desde a primeira.</p></details>
+      <details><summary>Quando a comissão é paga?</summary><p>Em reais e em duas partes: 50% quando a família paga a entrada e 50% na quitação do pacote, nos prazos do termo de adesão.</p></details>
+      <details><summary>Como funciona a vaga do treinador?</summary><p>Com 15 atletas ou mais da sua instituição, um treinador viaja com o grupo como staff, com hospedagem, treinos e jogo incluídos. A passagem aérea dele fica por conta da instituição.</p></details>
+      <details><summary>Minha equipe precisa vender?</summary><p>Não. Você apresenta e indica. Atendimento, reunião de pais e venda ficam com a equipe LTX; a contratação e a emissão do pacote saem pela Next Sport Travel, operadora parceira do programa.</p></details>
       <details><summary>Posso indicar famílias que não são alunas?</summary><p>Sim. Toda inscrição feita pelo seu link conta para a sua instituição.</p></details>
       <details><summary>Até quando as inscrições ficam abertas?</summary><p>Até 8 de maio de 2027, uma semana antes da viagem, ou até as vagas acabarem.</p></details>
     </div>
